@@ -11,7 +11,7 @@
 
 ### Writing the Code
 Now you're set to write some code.
-Start by ensuring your main class inherits from IAddon from the SkEditor.API namespace. Then, implement the Name and Version string fields, along with the OnEnable method.
+Start by ensuring your main class inherits from IAddon from the `SkEditor.API` namespace. Then, implement the Name and Version string fields, along with the OnEnable method.
 
 Here's an example class for reference:
 ```csharp
