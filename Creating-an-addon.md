@@ -6,7 +6,7 @@
 5. Lastly, click the "Create" button to finish.
 
 ### Adding SkEditor API from Nuget
-1. Right click on the project in `Solution Explorer` and click `Manage Nuget Packages`.
+1. Right click the project in `Solution Explorer` and click `Manage Nuget Packages`.
 2. Search for `SkEditor` and install it.
 
 ### Writing the Code
@@ -21,19 +21,19 @@ namespace TestAddon;
 
 public class TestAddon : IAddon
 {
-	public string Name => "TestAddon";
+    public string Name => "TestAddon";
 
-	public string Version => "1.0.0";
+    public string Version => "1.0.0";
 
-	public void OnEnable()
-	{
-		ApiVault.Get().ShowMessage("Enabled!", "TestAddon enabled!");
-	}
+    public void OnEnable()
+    {
+        ApiVault.Get().ShowMessage("Enabled!", "TestAddon enabled!");
+    }
 }
 ```
 
 ### Using the Addon
 To use your addon:
-1. Click the Run button at the top of Visual Studio
+1. Right click the project in `Solution Explorer` and click `Pack`.
 2. Copy `YourAddonName.dll` from `YourProjectName\bin\Debug\net8.0`
 3. And paste it into `%appdata%\SkEditor\Addons`
