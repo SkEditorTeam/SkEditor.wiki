@@ -1,7 +1,3 @@
-> [!NOTE]  
-> The download links are currently hosted on my personal domain.  
-> In the future, there will be a dedicated downloads website where you can easily access all the files.
-
 ## Installing .NET
 Before you can use SkEditor, you'll need to install the [.NET 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).  
 You **don't** need the SDK.
@@ -9,7 +5,7 @@ You **don't** need the SDK.
 ## Linux
 Getting SkEditor up and running on Linux is straightforward - you just need the right ZIP archive.  
 
-You can download the latest version [here](https://notro.me/resources/SkEditor-2.5.0-linux-x64.zip).  
+You can download the latest version from the [latest release](https://github.com/SkEditorTeam/SkEditor/releases/tag/v2.7.1-prerelease) page.
 Once downloaded, simply run the `SkEditor` file.
 
 > [!IMPORTANT]  
@@ -22,9 +18,7 @@ Setting up SkEditor on macOS is a bit more complicated, but don't worry - it's s
 
 First, you'll need to determine whether you have an ARM or Intel-based Mac. You can find this information in the "About This Mac" window.
 
-Next, download the appropriate file for your system:
-- [ARM version](https://notro.me/resources/SkEditorMac-arm64.zip)
-- [Intel version](https://notro.me/resources/SkEditorMac-intel.zip)
+Next, download the appropriate file for your system in the [latest release](https://github.com/SkEditorTeam/SkEditor/releases/tag/v2.7.1-prerelease) page. Choose `x64` for Intel and `arm64` for ARM.
 
 After extracting the archive, you'll have the SkEditor.app package.
 
