@@ -5,7 +5,7 @@ You **don't** need the SDK.
 ## Linux
 Getting SkEditor up and running on Linux is straightforward - you just need the right ZIP archive.  
 
-You can download the latest version from the [latest release](https://github.com/SkEditorTeam/SkEditor/releases/tag/v2.7.1-prerelease) page.
+You can download the latest version from the [latest release](https://github.com/SkEditorTeam/SkEditor/releases/latest) page.
 Once downloaded, simply run the `SkEditor` file.
 
 > [!IMPORTANT]  
@@ -18,7 +18,7 @@ Setting up SkEditor on macOS is a bit more complicated, but don't worry - it's s
 
 First, you'll need to determine whether you have an ARM or Intel-based Mac. You can find this information in the "About This Mac" window.
 
-Next, download the appropriate file for your system in the [latest release](https://github.com/SkEditorTeam/SkEditor/releases/tag/v2.7.1-prerelease) page. Choose `x64` for Intel and `arm64` for ARM.
+Next, download the appropriate file for your system in the [latest release](https://github.com/SkEditorTeam/SkEditor/releases/latest) page. Choose `x64` for Intel and `arm64` for ARM.
 
 After extracting the archive, you'll have the SkEditor.app package.
 
