@@ -11,23 +11,29 @@
 
 ### Writing the Code
 Now you're set to write some code.
-Start by ensuring your main class inherits from IAddon from the `SkEditor.API` namespace. Then, implement the Name and Version string fields, along with the OnEnable method.
+Start by ensuring your main class inherits from IAddon from the `SkEditor.API` namespace. Then, implement all of the required interface fields and methods.
 
 Here's an example class for reference:
 ```csharp
 using SkEditor.API;
 
-namespace TestAddon;
+namespace SkEditorTestAddon;
 
 public class TestAddon : IAddon
 {
     public string Name => "TestAddon";
 
+    public string Identifier => "TestAddon";
+
     public string Version => "1.0.0";
+
+    public string? Description => "A test addon for SkEditor";
+
+    public Version GetMinimalSkEditorVersion() => new(2, 8, 0);
 
     public void OnEnable()
     {
-        ApiVault.Get().ShowMessage("Enabled!", "TestAddon enabled!");
+        SkEditorAPI.Windows.ShowMessage("Enabled!", "TestAddon enabled!");
     }
 }
 ```
@@ -35,5 +41,5 @@ public class TestAddon : IAddon
 ### Using the Addon
 To use your addon:
 1. Right click the project in `Solution Explorer` and click `Pack`.
-2. Copy `YourAddonName.dll` from `YourProjectName\bin\Debug\net8.0`
+2. Copy `YourAddonName.dll` from `YourProjectName\bin\Debug\net8.0` or similar folder.
 3. And paste it into `%appdata%\SkEditor\Addons`
