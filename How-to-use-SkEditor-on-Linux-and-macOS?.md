@@ -8,7 +8,7 @@ Getting SkEditor up and running on Linux is straightforward - you just need the 
 You can download the latest version from the [latest release](https://github.com/SkEditorTeam/SkEditor/releases/latest) page.
 Once downloaded, set the file to an executable (`chmod +x ./SkEditor`). Then, you can simply run the `SkEditor` file.
 
-In the future, SkEditor will probably be added to some of the Linux package managers.
+In the future, SkEditor will probably be added to some Linux package managers.
 
 ## macOS
 
