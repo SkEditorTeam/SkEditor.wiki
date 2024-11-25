@@ -1,4 +1,4 @@
-This guide will show you how to set up SkEditor to work with FTP programs for editing remote files. While this guide focuses on WinSCP, you can also use alternatives like FileZilla.
+This guide will show you how to set up SkEditor to work with (S)FTP programs for editing remote files. While this guide focuses on WinSCP, you can also use alternatives like FileZilla.
 
 ## Prerequisites
 
