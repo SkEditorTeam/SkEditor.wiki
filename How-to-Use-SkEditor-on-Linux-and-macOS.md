@@ -1,6 +1,8 @@
 ## Installing .NET
-Before you can use SkEditor, you'll need to install the [.NET 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).  
-You **don't** need the SDK.
+> [!IMPORTANT]
+> Before you can use SkEditor, you'll **need** to install the [.NET 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).  
+> You **don't** need the SDK.  
+> Without it, SkEditor **won't** run!
 
 ## Linux
 Getting SkEditor up and running on Linux is straightforward - you just need the right ZIP archive.  
