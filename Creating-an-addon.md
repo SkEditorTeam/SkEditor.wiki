@@ -12,6 +12,8 @@
 1. Right click the project in `Solution Explorer` and click `Manage Nuget Packages`.
 2. Search for `SkEditor` and install it.
 
+You can also use the .NET CLI: `dotnet add package SkEditor`
+
 ### Writing the Code
 Now you're set to write some code.
 Start by ensuring your main class inherits from IAddon from the `SkEditor.API` namespace. Then, implement all of the required interface fields and methods.
